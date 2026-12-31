@@ -1,27 +1,22 @@
 class Shabc < Formula
   desc "Compiler frontend for the SHAB language"
   homepage "https://github.com/Humbulan/shab-lang"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
-    on_intel do
-      url "https://github.com/Humbulan/shab-lang/releases/download/v0.1.0/shab-darwin-amd64.tar.gz"
-      sha256 "266668577abe20f75c6b14028fcc5056e38a8b35c2900016f07ecc73332acb8f"
-    end
-    on_arm do
-      url "https://github.com/Humbulan/shab-lang/releases/download/v0.1.0/shab-darwin-arm64.tar.gz"
-      sha256 "a9c1f559003b8d9af4a7435805119268648adeeb190d7ffbdb50bf8d5a69c6e1"
-    end
+    # No darwin-arm64 tarball yet — x86_64 binary runs under Rosetta 2
+    url "https://github.com/Humbulan/shab-lang/releases/download/v0.2.0/shab-darwin-amd64.tar.gz"
+    sha256 "26915fa9d5c7306b39ae989b1d1c307346a934bda4670c2959aa1258af37de7f"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Humbulan/shab-lang/releases/download/v0.1.0/shab-linux-amd64.tar.gz"
-      sha256 "9756a33bc799565cae28f5d97a22dcbb01f162943884ea5bac63da6147f2151d"
+      url "https://github.com/Humbulan/shab-lang/releases/download/v0.2.0/shab-linux-amd64.tar.gz"
+      sha256 "266ec175f5e7b9d46ee9e5df62ec36b601474454a7d0004dd70130878fd3f62b"
     end
     on_arm do
-      url "https://github.com/Humbulan/shab-lang/releases/download/v0.1.0/shab-linux-arm64.tar.gz"
-      sha256 "e946f0239c9a76decbd151a0135fde04e3cd2f8fa63e574977d1483f4b90073b"
+      url "https://github.com/Humbulan/shab-lang/releases/download/v0.2.0/shab-linux-arm64.tar.gz"
+      sha256 "1de1ed14cddfd0aeb02280cfcf6d31d596fca7fb8193ec160393465270fe379b"
     end
   end
 
